@@ -24,6 +24,7 @@ After evaluating `myScheme`, `API Setu`, `Karnataka Open Data Portal`, `OpenCity
 
 - `DATA_GOV_API_KEY` is **never** prefixed with `VITE_` and **never** bundled into frontend JavaScript.
 - Local development (`npm run dev`) routes `/api/ogd-status` and `/api/ogd-schemes` through the server middleware in `vite.config.js` using `server/ogdProxy.js`.
+- Production on **Vercel** routes `/api/ogd-status` and `/api/ogd-schemes` through `api/ogd-status.js` and `api/ogd-schemes.js` (configured in `vercel.json`).
 - Production on **Netlify** routes `/api/ogd-status` and `/api/ogd-schemes` through `netlify/functions/ogd-schemes.js` (configured in `netlify.toml`).
 - `.env` is ignored in `.gitignore`.
 
@@ -53,14 +54,20 @@ After evaluating `myScheme`, `API Setu`, `Karnataka Open Data Portal`, `OpenCity
 
 ## Free Deployment
 
-### Option 1: Netlify (Recommended — supports secure serverless API proxy)
+### Option 1: Vercel (Recommended — serverless API proxy pre-configured)
+1. Import **`Rahul-Gowda-KL/raita-mitra`** at [vercel.com/new](https://vercel.com/new).
+2. Build settings auto-load from `vercel.json` (`framework: vite`, `npm run build`, output `dist`, serverless functions in `api/`).
+3. *(Optional for live `data.gov.in` records)* Add `DATA_GOV_API_KEY` and `DATA_GOV_RESOURCE_ID` under **Project Settings → Environment Variables**.
+4. Deploy!
+
+### Option 2: Netlify (Also pre-configured — secure serverless API proxy)
 1. Push this repository to GitHub (confirm `.env` is NOT committed).
 2. Import the repository on [Netlify](https://app.netlify.com).
 3. Build settings are pre-configured in `netlify.toml` (`npm run build`, publish `dist`, functions `netlify/functions`).
 4. Under **Site settings → Environment variables**, add `DATA_GOV_API_KEY` and `DATA_GOV_RESOURCE_ID`.
 5. Deploy!
 
-### Option 2: GitHub Pages (Static verified catalog only)
+### Option 3: GitHub Pages (Static verified catalog only)
 Hash-based routing (`#/schemes`, `#/scheme/<id>`) and `base: './'` are already enabled so the static build runs on GitHub Pages; however, GitHub Pages cannot execute serverless proxy functions, so live `data.gov.in` API calls require Netlify/another serverless host to keep your API key secret.
 
 ## Categories Covered (10)
