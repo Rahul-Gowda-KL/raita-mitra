@@ -1,5 +1,7 @@
 # Raita Mitra (ರೈತ ಮಿತ್ರ)
 
+> **⚠️ Important Accuracy Disclaimer (Vibe-Coded Project):** This application was **vibe-coded with AI assistance**. Some scheme details, subsidy amounts, eligibility conditions, dates, or links may be inaccurate, incomplete, or outdated. **Always verify every detail against real official government portals (`.gov.in` / `.karnataka.gov.in`) or your local Raitha Samparka Kendra (RSK) / department office before relying on it.**
+
 A bilingual (Kannada & English) web application helping farmers and allied-sector beneficiaries in Karnataka discover Central and Karnataka State Government schemes, check benefits and eligibility, prepare required documents, and follow official application links.
 
 ## Single API Provider Selection

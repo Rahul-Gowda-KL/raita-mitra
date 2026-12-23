@@ -113,6 +113,9 @@ export const UI_TEXT = {
     footerKcc: 'Kisan Call Centre (Toll-Free): 1800-180-1551',
     footerDisclaimer:
       'Raita Mitra is an informational guide and does not accept applications, payments, or personal documents. Always apply through official .gov.in / .karnataka.gov.in portals or Raitha Samparka Kendras.',
+    vibeCodedTitle: 'Verify before applying (AI / Vibe-coded project)',
+    vibeCodedNotice:
+      'Notice: This website was vibe-coded with AI assistance. Some scheme details, subsidy amounts, eligibility rules, or links may be outdated or inaccurate — please verify everything against real official government portals (.gov.in / .karnataka.gov.in) or your local Raitha Samparka Kendra (RSK) before applying.',
     liveDataTableTitle: 'Live Records from api.data.gov.in',
     liveDataEmpty: 'Configure DATA_GOV_API_KEY and DATA_GOV_RESOURCE_ID on the server to display live rows directly from data.gov.in.',
     liveDataRefresh: 'Refresh Live Data',
@@ -234,6 +237,9 @@ export const UI_TEXT = {
     footerKcc: 'ಕಿಸಾನ್ ಕಾಲ್ ಸೆಂಟರ್ (ಉಚಿತ): 1800-180-1551',
     footerDisclaimer:
       'ರೈತ ಮಿತ್ರ ಕೇವಲ ಮಾಹಿತಿ ಮಾರ್ಗದರ್ಶಿ ವೆಬ್‌ಸೈಟ್ ಆಗಿದ್ದು, ಇಲ್ಲಿ ಅರ್ಜಿ, ಹಣ ಅಥವಾ ವೈಯಕ್ತಿಕ ದಾಖಲೆಗಳನ್ನು ಸ್ವೀಕರಿಸಲಾಗುವುದಿಲ್ಲ. ದಯವಿಟ್ಟು ಅಧಿಕೃತ .gov.in / .karnataka.gov.in ಪೋರ್ಟಲ್‌ಗಳು ಅಥವಾ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರಗಳಲ್ಲಿ ಮಾತ್ರ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.',
+    vibeCodedTitle: 'ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಮೊದಲು ಪರಿಶೀಲಿಸಿ (AI / ವೈಬ್-ಕೋಡ್ ಯೋಜನೆ)',
+    vibeCodedNotice:
+      'ಗಮನಿಸಿ: ಈ ವೆಬ್‌ಸೈಟ್ ಅನ್ನು AI ಸಹಾಯದಿಂದ (vibe-coded) ನಿರ್ಮಿಸಲಾಗಿದೆ. ಕೆಲವು ಯೋಜನೆಗಳ ವಿವರಗಳು, ಸಹಾಯಧನ ಮೊತ್ತ, ಅರ್ಹತಾ ನಿಯಮಗಳು ಅಥವಾ ಲಿಂಕ್‌ಗಳು ಹಳೆಯದಾಗಿರಬಹುದು ಅಥವಾ ತಪ್ಪಾಗಿರಬಹುದು — ದಯವಿಟ್ಟು ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಮೊದಲು ಅಧಿಕೃತ ಸರ್ಕಾರಿ ಪೋರ್ಟಲ್‌ಗಳು (.gov.in / .karnataka.gov.in) ಅಥವಾ ನಿಮ್ಮ ಸಮೀಪದ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರದಲ್ಲಿ (RSK) ನೈಜ ಮಾಹಿತಿಯನ್ನು ದೃಢೀಕರಿಸಿ.',
     liveDataTableTitle: 'api.data.gov.in ಲೈವ್ ದಾಖಲೆಗಳು',
     liveDataEmpty: 'data.gov.in ನಿಂದ ಲೈವ್ ದಾಖಲೆಗಳನ್ನು ನೋಡಲು ಸರ್ವರ್‌ನಲ್ಲಿ DATA_GOV_API_KEY ಮತ್ತು DATA_GOV_RESOURCE_ID ಹೊಂದಿಸಿ.',
     liveDataRefresh: 'ಲೈವ್ ಡೇಟಾ ರಿಫ್ರೆಶ್ ಮಾಡಿ',

@@ -77,6 +77,9 @@ export default function Footer({ lang, onNavigate }) {
 
       <div className="footer-bottom">
         <div className="container footer-bottom-inner">
+          <p className="footer-vibe-warning">
+            <strong>{t.vibeCodedTitle}:</strong> {t.vibeCodedNotice}
+          </p>
           <p>{t.footerDisclaimer}</p>
         </div>
       </div>

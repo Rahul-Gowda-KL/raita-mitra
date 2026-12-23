@@ -4,6 +4,7 @@ import {
   Database,
   CheckCircle2,
   AlertCircle,
+  AlertTriangle,
   IdCard,
   FileText,
   Landmark,
@@ -180,6 +181,18 @@ export default function HomeView({
                 <ArrowRight size={15} aria-hidden="true" />
               </button>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Honest Vibe-Coded Accuracy Disclaimer */}
+      <section className="disclaimer-strip-wrap">
+        <div className="container">
+          <div className="vibe-disclaimer-bar" role="note" aria-label={t.vibeCodedTitle}>
+            <AlertTriangle size={20} aria-hidden="true" />
+            <p>
+              <strong>{t.vibeCodedTitle}:</strong> {t.vibeCodedNotice}
+            </p>
           </div>
         </div>
       </section>
